@@ -1,0 +1,117 @@
+:root {
+  --primary: #6c63ff;
+  --secondary: #f4f4f4;
+  --dark: #333;
+  --light: #fff;
+}
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  line-height: 1.6;
+  background: var(--secondary);
+  color: var(--dark);
+}
+
+/* Utility */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+  padding: 40px 0;
+}
+
+h1, h2, h3 {
+  color: var(--primary);
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(to right, #6c63ff, #5146e1);
+  color: var(--light);
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+.btn {
+  background: var(--light);
+  color: var(--primary);
+  padding: 10px 25px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #ddd;
+}
+
+/* About Section */
+.about {
+  background: var(--light);
+  text-align: center;
+  padding: 60px 20px;
+}
+
+/* Features Section */
+.features {
+  background: #e8eaf6;
+}
+
+.feature-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.card {
+  background: var(--light);
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  flex: 1;
+  min-width: 280px;
+  max-width: 320px;
+  text-align: center;
+}
+
+/* Tips Section */
+.tips {
+  background: var(--light);
+  padding: 60px 20px;
+}
+
+.tips ul {
+  list-style: square inside;
+  max-width: 700px;
+  margin: auto;
+  font-size: 1.1rem;
+}
+
+/* Footer */
+footer {
+  background: var(--primary);
+  color: var(--light);
+  text-align: center;
+  padding: 20px 10px;
+}
